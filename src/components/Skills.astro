@@ -1,5 +1,18 @@
 ---
+import TagItem from "./common/TagItem.astro";
+
 // Skills section
+const skills = [
+  "JavaScript",
+  "TypeScript",
+  "React",
+  "Next.js",
+  "Node.js",
+  "FastAPI",
+  "PostgreSQL",
+  "MongoDB",
+  "Tailwind CSS",
+];
 ---
 
 <section
@@ -24,52 +37,8 @@
       user interfaces to designing robust backend systems.
     </p>
 
-    <div class="flex flex-wrap gap-2">
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        JavaScript
-      </div>
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        TypeScript
-      </div>
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        React
-      </div>
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        Next.js
-      </div>
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        Node.js
-      </div>
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        FastAPI
-      </div>
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        PostgreSQL
-      </div>
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        MongoDB
-      </div>
-      <div
-        class="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300"
-      >
-        Tailwind CSS
-      </div>
-    </div>
+    <ul class="flex flex-wrap gap-2">
+      {skills.map((skill) => <TagItem tag={skill} />)}
+    </ul>
   </div>
 </section>
